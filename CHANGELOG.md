@@ -1,5 +1,11 @@
 # astro-custom-toc
 
+## 5.0.4
+
+### Patch Changes
+
+- [#639](https://github.com/Robot-Inventor/astro-custom-toc/pull/639) [`cbaf3e3`](https://github.com/Robot-Inventor/astro-custom-toc/commit/cbaf3e386560fbfd2311a2aaf135d70476e571a9) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency @astrojs/markdown-satteri to ^0.5.0
+
 ## 5.0.3
 
 ### Patch Changes
