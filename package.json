@@ -35,9 +35,9 @@
     "format:check": "oxfmt --check .",
     "lint": "tsc --noEmit && knip && oxlint src",
     "test": "vitest",
-    "version": "npm run build && git add .",
-    "ci:version": "changeset version && npm run version",
-    "ci:publish": "npm run build && changeset publish"
+    "version": "bun run build && git add .",
+    "ci:version": "changeset version && bun run version",
+    "ci:publish": "bun run build && changeset publish"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.2.0",
