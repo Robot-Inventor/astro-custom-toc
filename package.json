@@ -30,10 +30,10 @@
     "provenance": true
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsrs",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "lint": "tsc --noEmit && knip && oxlint src",
+    "lint": "knip && oxlint --type-check src",
     "test": "vitest",
     "version": "bun run build && git add .",
     "ci:version": "changeset version && bun run version",
@@ -58,7 +58,7 @@
     "knip": "^6.0.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.83.0",
-    "typescript": "^7.0.0",
+    "tsrs": "^7.1.0-rc.4",
     "vfile": "^6.0.3",
     "vitest": "^5.0.0"
   },
