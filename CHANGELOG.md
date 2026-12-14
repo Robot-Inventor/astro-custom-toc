@@ -1,5 +1,13 @@
 # astro-custom-toc
 
+## 5.0.5
+
+### Patch Changes
+
+- [#647](https://github.com/Robot-Inventor/astro-custom-toc/pull/647) [`80e20f4`](https://github.com/Robot-Inventor/astro-custom-toc/commit/80e20f4ca949c680318d45f076a5126fd675fd35) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency unified to ^11.0.5
+
+- [#646](https://github.com/Robot-Inventor/astro-custom-toc/pull/646) [`8a6de6b`](https://github.com/Robot-Inventor/astro-custom-toc/commit/8a6de6beab60bd72b25ebed5e7a2ac55e0374dcb) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency satteri to ^0.11.7
+
 ## 5.0.4
 
 ### Patch Changes
