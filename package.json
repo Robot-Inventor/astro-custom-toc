@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",
-    "@astrojs/markdown-satteri": "^0.5.0",
+    "@astrojs/markdown-satteri": "^0.5.1",
     "@types/hast": "^3.0.5",
     "github-slugger": "^2.0.0",
     "rehype-custom-toc": "^1.1.12",
@@ -54,7 +54,7 @@
     "@changesets/cli": "^3.2.0",
     "@robot-inventor/oxlint-config": "^2.2.2",
     "@robot-inventor/tsconfig-base": "^7.2.0",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "knip": "^6.57.0",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
@@ -63,6 +63,6 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "astro": "^7.5.2"
+    "astro": "^7.5.3"
   }
 }
