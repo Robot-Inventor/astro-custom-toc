@@ -1,5 +1,11 @@
 # astro-custom-toc
 
+## 5.0.6
+
+### Patch Changes
+
+- [#665](https://github.com/Robot-Inventor/astro-custom-toc/pull/665) [`5dba7e4`](https://github.com/Robot-Inventor/astro-custom-toc/commit/5dba7e41ae6812c199f4628767e0f96e856ca1a2) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update astro monorepo
+
 ## 5.0.5
 
 ### Patch Changes
