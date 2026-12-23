@@ -55,7 +55,7 @@
     "@robot-inventor/oxlint-config": "^2.2.2",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "astro": "^7.5.3",
-    "knip": "^6.57.0",
+    "knip": "^6.58.0",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
     "tsrs": "^7.1.0",
